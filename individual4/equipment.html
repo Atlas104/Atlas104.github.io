@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Equipment | Digital Trails</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DIGITAL<span>TRAILS</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trails.html">Trails</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="equipment.html" class="active">Equipment</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Toggle color theme">
+                Dark Mode
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="page-hero equipment-banner">
+
+            <div class="container">
+
+                <p class="eyebrow">PREPARATION MEETS ADVENTURE</p>
+                <h1>Gear Up</h1>
+
+                <p>
+                    Prepare your next adventure with essential 
+		    equipment and an interactive packing checklist. 
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Equipment Introduction -->
+        <section class="section container">
+
+            <article class="feature-row">
+
+                <div class="image-wrap">
+                    <img src="images/equipment.jpg"
+                         alt="Backpack and essential outdoor hiking equipment">
+                </div>
+
+                <div class="feature-content">
+
+                    <p class="eyebrow">PACK WITH PURPOSE</p>
+                    <h2>Preparation Makes a Difference</h2>
+
+                    <p>
+                        Bring important equipment so that hiking
+			can be comfortable and help you respond 
+			to unexpected situations. 
+                    </p>
+
+                    <p>
+                        Consider the length of your hike, terrain,
+			weather conditions, an available resources before
+			deciding what to bring. 
+                    </p>
+
+                    <a href="#packing-checklist" class="btn-primary">
+                        Start Packing
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- Interactive Checklist -->
+        <section class="section alternate" id="packing-checklist">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">INTERACTIVE TOOL</p>
+                    <h2>Your Packing Checklist</h2>
+
+                    <p>
+                        Check each item off as your prepare your equipment.
+			Your progress is saved in your browser. 
+                    </p>
+
+                </div>
+
+
+                <div class="packing-layout">
+
+                    <div class="checklist-panel">
+
+                        <h3>Essential Equipment</h3>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="backpack">
+                            <span>Backpack</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="water">
+                            <span>Water and extra hydration supplies</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="food">
+                            <span>Food and extra snacks</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="footwear">
+                            <span>Appropriate hiking footwear</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="navigation">
+                            <span>Map, compass, or offline navigation</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="firstaid">
+                            <span>First aid kit</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="clothing">
+                            <span>Extra clothing and weather protection</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="light">
+                            <span>Headlamp and spare power</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="sun">
+                            <span>Sunscreen and sun protection</span>
+                        </label>
+
+                        <label class="checklist-item">
+                            <input type="checkbox" class="gear-check"
+                                   value="emergency">
+                            <span>Emergency shelter and supplies</span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- Progress Panel -->
+                    <aside class="progress-panel">
+
+                        <p class="eyebrow">YOUR PROGRESS</p>
+
+                        <div id="packing-percent">0%</div>
+
+                        <progress id="packing-progress"
+                                  value="0"
+                                  max="10"
+                                  aria-label="Packing checklist progress">
+                        </progress>
+
+                        <p id="packing-status" aria-live="polite">
+                            0 of 10 items packed
+                        </p>
+
+                        <p id="packing-message" aria-live="polite">
+                            Start checking off your equipment.
+                        </p>
+
+                        <button id="reset-checklist" class="btn-secondary">
+                            Reset Checklist
+                        </button>
+
+                        <p class="small-note">
+                            This is a starting checklist. Additional
+			    equipment may be required depending on your
+			    conditions and destination. 
+                        </p>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Equipment Tips -->
+        <section class="section container">
+
+            <div class="section-heading">
+                <h2>Equipment Tips</h2>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+
+                    <span class="number">01</span>
+                    <h3>Choose Comfortable Gear</h3>
+
+                    <p>
+                        Select the equipment that fits properly and 
+			test it before going on a long hike. 
+                    </p>
+
+                </article>
+
+                <article class="info-card">
+
+                    <span class="number">02</span>
+                    <h3>Prepare for Weather</h3>
+
+                    <p>
+                        Check the forecast and bring the right
+			clothing for possible changing outdoor conditions.
+                    </p>
+
+                </article>
+
+                <article class="info-card">
+
+                    <span class="number">03</span>
+                    <h3>Bring Backup Supplies</h3>
+
+                    <p>
+                        Carry extra essentials and avoid relying 
+			completely on a smartphone for navigation.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Digital Trails</p>
+        <a href="../index.html">&larr; Back to Portfolio</a>
+    </footer>
+
+</body>
+</html>

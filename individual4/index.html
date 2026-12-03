@@ -1,22 +1,256 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
-        <title>Final Project | Under Construction</title>
-        <style>*{box-sizing:border-box}body{margin:0;background:#0b1729;color:#f2f7ff;font-family:Arial,sans-serif}nav{padding:20px 7%;background:#12253e}a{color:#9ce4e8}main{min-height:75vh;display:grid;place-items:center;text-align:center;padding:32px}.inner{max-width:600px}h1{font-size:clamp(38px,6vw,68px);margin:12px 0}p{color:#b9c9dc;line-height:1.7}.tag{color:#87dce4;letter-spacing:3px;text-transform:uppercase;font-size:13px}.symbol{font-size:66px}</style>
-    </head>
-    <body>
-        <nav>
-            <a href="../index.html">← Back to Web Development Portfolio</a>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Trails | Explore Beyond</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DIGITAL<span>TRAILS</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="trails.html">Trails</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Toggle color theme">
+                Dark Mode
+            </button>
+
         </nav>
-        <main>
-            <div class="inner">
-                <div class="symbol">⚒</div>
-                <p class="tag">Individual Assignment 4</p>
-                <h1>Something New Is in the Works.</h1>
-                <p>My final web development project is currently under construction. Check back soon to explore the finished experience.</p>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">DISCOVER. EXPLORE. EXPERIENCE.</p>
+
+                <h1>Adventure Begins<br>Beyond the Screen.</h1>
+
+                <p>
+                    Find breathtaking landscapes, find new trails, and prepare 
+		    for your next outdoor adventure. The world
+		    awaits to be explored. 
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="trails.html" class="btn-primary">
+                        Explore Trails
+                    </a>
+
+                    <a href="guide.html" class="btn-outline">
+                        Plan Your Adventure
+                    </a>
+                </div>
+
             </div>
-        </main>
-    </body>
+
+            <span class="hero-caption">
+                DIGITAL TRAILS / EXPLORE BEYOND
+            </span>
+
+        </section>
+
+
+        <!-- Introduction -->
+        <section class="section container">
+
+            <div class="section-heading">
+                <p class="eyebrow">WELCOME TO DIGITAL TRAILS</p>
+
+                <h2>Find Your Next Adventure</h2>
+
+                <p>
+                    Digital Trails combines curiosity with the natural world.
+		    Whether you like challenging mountain hikes, peaceful 
+		    forest walks, or looking for new destinations, there is 
+		    always something new to explore.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat">
+                    <strong>06</strong>
+                    <span>Landscape Types</span>
+                </div>
+
+                <div class="stat">
+                    <strong>03</strong>
+                    <span>Difficulty Levels</span>
+                </div>
+
+                <div class="stat">
+                    <strong>10</strong>
+                    <span>Packing Essentials</span>
+                </div>
+
+                <div class="stat">
+                    <strong>01</strong>
+                    <span>World to Explore</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Featured Experiences -->
+        <section class="section alternate">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">FIND YOUR ESCAPE</p>
+                    <h2>Featured Experiences</h2>
+
+                    <p>
+                        From quiet forests to amazing mountain views,
+			discover the environments that give inspiration 
+			for adventure.
+                    </p>
+                </div>
+
+                <div class="card-grid">
+
+                    <article class="card">
+
+                        <div class="image-wrap">
+                            <img src="images/forest.jpg"
+                                 alt="Trail surrounded by evergreen trees"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="card-content">
+                            <span class="tag easy">Relaxing</span>
+                            <h3>Into the Forest</h3>
+
+                            <p>
+                                Escape the noises of everyday life and 
+				reconnect with nature through the peaceful 
+				outdoors and woodland trails. 
+                            </p>
+
+                            <a href="trails.html" class="text-link">
+                                Explore forest trails &rarr;
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="image-wrap">
+                            <img src="images/mountain.jpg"
+                                 alt="Mountain peaks above a rocky landscape"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="card-content">
+                            <span class="tag hard">Adventurous</span>
+                            <h3>Above the Clouds</h3>
+
+                            <p>
+                                Challenge yourself with mountain adventures
+				and find amazing views from higher elevations. 
+                            </p>
+
+                            <a href="trails.html" class="text-link">
+                                Explore mountain trails &rarr;
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="image-wrap">
+                            <img src="images/lake.jpg"
+                                 alt="Calm lake surrounded by mountains"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="card-content">
+                            <span class="tag easy">Peaceful</span>
+                            <h3>Beyond the Shore</h3>
+
+                            <p>
+                                Discover relaxing paths beside scenic lakes, 
+				calm waters, and beautiful reflections.
+                            </p>
+
+                            <a href="destinations.html" class="text-link">
+                                Discover destinations &rarr;
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Call to Action -->
+        <section class="section container">
+
+            <div class="callout">
+
+                <p class="eyebrow">BE PREPARED</p>
+                <h2>Every Adventure Starts With a Plan.</h2>
+
+                <p>
+                    Use our interactive packing checklist to prepare
+		    the essentials before making way to the outdoors. 
+                </p>
+
+                <a href="equipment.html" class="btn-primary">
+                    Open Packing Checklist
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Fixed Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Digital Trails</p>
+        <a href="../index.html">&larr; Back to Portfolio</a>
+    </footer>
+
+</body>
 </html>

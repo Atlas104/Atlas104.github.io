@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Digital Trails</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DIGITAL<span>TRAILS</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trails.html">Trails</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Toggle color theme">
+                Dark Mode
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="page-hero contact-banner">
+
+            <div class="container">
+
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h1>Get in Touch</h1>
+
+                <p>
+                    Share your thoughts, suggest a destination,
+		    or tell us about your outdoor experiences. 
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section container">
+
+            <div class="contact-layout">
+
+                <!-- Contact Information -->
+                <aside class="contact-info">
+
+                    <p class="eyebrow">START A CONVERSATION</p>
+                    <h2>Every Adventure Has a Story.</h2>
+
+                    <p>
+                        Digital Trails was made to encourage
+			exploration, curiosity, and appreciation
+			for the natural world. 
+                    </p>
+
+                    <p>
+                        Whether you have a question about the website
+			or want to share a suggestion, we would love 
+			to hear your ideas. 
+                    </p>
+
+                    <div class="contact-image image-wrap">
+
+                        <img src="images/forest.jpg"
+                             alt="Peaceful trail through a forest">
+
+                    </div>
+
+                    <h3>Topics You Can Share</h3>
+
+                    <ul class="feature-list">
+                        <li>Trail recommendations</li>
+                        <li>Outdoor photography</li>
+                        <li>Equipment suggestions</li>
+                        <li>Website feedback</li>
+                        <li>General questions</li>
+                    </ul>
+
+                </aside>
+
+
+                <!-- Bootstrap Contact Form -->
+                <div class="form-panel">
+
+                    <span class="form-badge">CONTACT FORM</span>
+
+                    <h2>Send a Message</h2>
+
+                    <p>
+                        Complete the form below to try out 
+			our contact feature. 
+                    </p>
+
+
+                    <form id="contact-form">
+
+                        <div class="row g-3">
+
+                            <!-- First Name -->
+                            <div class="col-md-6">
+
+                                <label for="first-name"
+                                       class="form-label">
+                                    First Name
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="first-name"
+                                       name="first-name"
+                                       autocomplete="given-name"
+                                       maxlength="60"
+                                       required>
+
+                            </div>
+
+
+                            <!-- Last Name -->
+                            <div class="col-md-6">
+
+                                <label for="last-name"
+                                       class="form-label">
+                                    Last Name
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="last-name"
+                                       name="last-name"
+                                       autocomplete="family-name"
+                                       maxlength="60"
+                                       required>
+
+                            </div>
+
+
+                            <!-- Email Address -->
+                            <div class="col-12">
+
+                                <label for="email" class="form-label">
+                                    Email Address
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="email"
+                                       name="email"
+                                       autocomplete="email"
+                                       placeholder="example@email.com"
+                                       required>
+
+                            </div>
+
+
+                            <!-- Subject Dropdown -->
+                            <div class="col-12">
+
+                                <label for="subject" class="form-label">
+                                    Subject
+                                </label>
+
+                                <select id="subject"
+                                        name="subject"
+                                        class="form-select"
+                                        required>
+
+                                    <option value="">
+                                        Select a subject
+                                    </option>
+
+                                    <option value="Trail Recommendation">
+                                        Trail Recommendation
+                                    </option>
+
+                                    <option value="Photography">
+                                        Photography
+                                    </option>
+
+                                    <option value="Equipment">
+                                        Equipment
+                                    </option>
+
+                                    <option value="Website Feedback">
+                                        Website Feedback
+                                    </option>
+
+                                    <option value="General Question">
+                                        General Question
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Message -->
+                            <div class="col-12">
+
+                                <label for="message" class="form-label">
+                                    Your Message
+                                </label>
+
+                                <textarea id="message"
+                                          name="message"
+                                          class="form-control"
+                                          rows="6"
+                                          maxlength="500"
+                                          placeholder="Tell us what is on your mind..."
+                                          required></textarea>
+
+                                <p id="character-count"
+                                   class="small-note">
+                                    0 / 500 characters
+                                </p>
+
+                            </div>
+
+
+                            <!-- Confirmation Checkbox -->
+                            <div class="col-12">
+
+                                <div class="form-check">
+
+                                    <input type="checkbox"
+                                           class="form-check-input"
+                                           id="confirmation"
+                                           required>
+
+                                    <label class="form-check-label"
+                                           for="confirmation">
+                                        I understand this is a
+                                        demonstration contact form.
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Submit Button -->
+                            <div class="col-12">
+
+                                <button type="submit"
+                                        class="btn btn-success w-100">
+                                    Submit Message
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+
+                    <!-- JavaScript Confirmation -->
+                    <div id="form-response"
+                         class="alert alert-success mt-4"
+                         role="status"
+                         hidden>
+                    </div>
+
+                    <p class="small-note mt-3">
+                        This form is a demonstration of client-side interaction.
+			Your message is not sent to an email address or 
+			stored on a server. 
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Digital Trails</p>
+        <a href="../index.html">&larr; Back to Portfolio</a>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>

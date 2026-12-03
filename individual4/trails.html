@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Trails | Digital Trails</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DIGITAL<span>TRAILS</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trails.html" class="active">Trails</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="guide.html">Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" aria-label="Toggle color theme">
+                Dark Mode
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="page-hero trails-banner">
+
+            <div class="container">
+                <p class="eyebrow">THE JOURNEY STARTS HERE</p>
+                <h1>Explore Trails</h1>
+
+                <p>
+                    Find a variety of hiking experiences and find 
+		    a difficulty level that would match your interests. 
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Trail Explorer -->
+        <section class="section container">
+
+            <div class="section-heading">
+                <h2>Find Your Trail</h2>
+
+                <p>
+                    Search by trail name or filter the collection
+		    by difficulty. 
+                </p>
+
+                <p class="small-note">
+                    These are just illustrative trail profiles, 
+		    not actual mapped hiking routes. 
+                </p>
+            </div>
+
+
+            <!-- Search and Filter Controls -->
+            <div class="filter-panel">
+
+                <div class="search-group">
+
+                    <label for="trail-search">Search trails</label>
+
+                    <input type="search"
+                           id="trail-search"
+                           placeholder="Search by name or landscape...">
+
+                </div>
+
+                <div class="filter-buttons">
+
+                    <button class="filter-btn selected"
+                            data-filter="all"
+                            aria-pressed="true">
+                        All Trails
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="easy"
+                            aria-pressed="false">
+                        Easy
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="moderate"
+                            aria-pressed="false">
+                        Moderate
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="hard"
+                            aria-pressed="false">
+                        Hard
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p id="trail-count" aria-live="polite">
+                Showing 6 trails
+            </p>
+
+
+            <!-- Trail Cards -->
+            <div class="card-grid" id="trail-grid">
+
+                <!-- Trail 1 -->
+                <article class="card trail-card" data-level="easy">
+
+                    <div class="image-wrap">
+                        <img src="images/forest.jpg"
+                             alt="Peaceful forest hiking path">
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="tag easy">Easy</span>
+
+                        <h3>Whispering Pines Trail</h3>
+
+                        <p>
+                            A peaceful forest walk surrounded by
+                            tall trees and natural scenery.
+                        </p>
+
+                        <div class="trail-details">
+                            <span>2.1 miles</span>
+                            <span>1 hour</span>
+                            <span>Forest</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Trail 2 -->
+                <article class="card trail-card" data-level="hard">
+
+                    <div class="image-wrap">
+                        <img src="images/mountain.jpg"
+                             alt="Rocky mountain summit">
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="tag hard">Hard</span>
+
+                        <h3>Summit Ridge Trail</h3>
+
+                        <p>
+                            A challenging mountain adventure
+			    that has open views and steep terrain. 
+                        </p>
+
+                        <div class="trail-details">
+                            <span>8.4 miles</span>
+                            <span>5 hours</span>
+                            <span>Mountain</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Trail 3 -->
+                <article class="card trail-card" data-level="easy">
+
+                    <div class="image-wrap">
+                        <img src="images/lake.jpg"
+                             alt="Scenic mountain lake">
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="tag easy">Easy</span>
+
+                        <h3>Mirror Lake Loop</h3>
+
+                        <p>
+                            A relaxing lakeside loop that features
+			    opportunities for photogrpahy and beautiful reflections. 
+                        </p>
+
+                        <div class="trail-details">
+                            <span>3.2 miles</span>
+                            <span>1.5 hours</span>
+                            <span>Lake</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Trail 4 -->
+                <article class="card trail-card" data-level="moderate">
+
+                    <div class="image-wrap">
+                        <img src="images/waterfall.jpg"
+                             alt="Waterfall surrounded by rocks and trees">
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="tag moderate">Moderate</span>
+
+                        <h3>Cascade Falls Trail</h3>
+
+                        <p>
+                            Look through uneven woodland paths
+			    that go towards a beautiful waterfall. 
+                        </p>
+
+                        <div class="trail-details">
+                            <span>4.6 miles</span>
+                            <span>2.5 hours</span>
+                            <span>Waterfall</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Trail 5 -->
+                <article class="card trail-card" data-level="hard">
+
+                    <div class="image-wrap">
+                        <img src="images/desert.jpg"
+                             alt="Red sandstone desert canyon">
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="tag hard">Hard</span>
+
+                        <h3>Red Canyon Passage</h3>
+
+                        <p>
+                            An exposed desert route that has rugged
+			    terrain and dramatic rock formations.
+                        </p>
+
+                        <div class="trail-details">
+                            <span>7.5 miles</span>
+                            <span>4.5 hours</span>
+                            <span>Desert</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Trail 6 -->
+                <article class="card trail-card" data-level="moderate">
+
+                    <div class="image-wrap">
+                        <img src="images/coast.jpg"
+                             alt="Ocean coastline and grassy cliffs">
+                    </div>
+
+                    <div class="card-content">
+
+                        <span class="tag moderate">Moderate</span>
+
+                        <h3>Oceanview Bluff Trail</h3>
+
+                        <p>
+                            Witness the fresh ocean air and the sweeping
+			    coastal views along rolling terrain. 
+                        </p>
+
+                        <div class="trail-details">
+                            <span>5.3 miles</span>
+                            <span>3 hours</span>
+                            <span>Coast</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- Empty Search Message -->
+            <div id="no-results" class="empty-state" hidden>
+
+                <h3>No trails found</h3>
+
+                <p>
+                    Attempt another search term or try a different 
+		    difficulty level. 
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Additional Information -->
+        <section class="section alternate">
+
+            <div class="container callout">
+
+                <h2>Not Sure Which Difficulty to Choose?</h2>
+
+                <p>
+                    Learn how distance, terrain, elevation, and preparation
+		    affect the hiking experience. 
+                </p>
+
+                <a href="guide.html" class="btn-primary">
+                    Read the Hiking Guide
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Digital Trails</p>
+        <a href="../index.html">&larr; Back to Portfolio</a>
+    </footer>
+
+</body>
+</html>
